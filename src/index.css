@@ -1,0 +1,88 @@
+.vehicle-details {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.tabs {
+  display: flex;
+  margin: 20px 0;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+  background-color: #f0f0f0;
+  margin-right: 2px;
+  transition: background 0.2s;
+}
+
+.tabs button.active {
+  background-color: #007bff;
+  color: white;
+}
+
+.list-container {
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  padding: 10px;
+  position: relative;
+  margin-bottom: 60px;
+}
+
+.registro {
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.add-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.modal, .edit-box {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+}
+
+.detalhes-list {
+  list-style: none;
+  padding: 0;
+}
+
+.detalhes-list li {
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+.detalhes-list li.selected {
+  background-color: #e0f0ff;
+}
+
+.edit-btn {
+  margin-left: 5px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 2px 5px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.edit-btn.remove {
+  background-color: #dc3545;
+}
